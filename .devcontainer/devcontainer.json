@@ -1,0 +1,17 @@
+{
+  "name": "DeepAI Code VM",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "forwardPorts": [3773],
+  "portsAttributes": {
+    "3773": {
+      "label": "DeepAI Code",
+      "onAutoForward": "silent"
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "bash .devcontainer/start.sh || true",
+  "remoteUser": "vscode"
+}
